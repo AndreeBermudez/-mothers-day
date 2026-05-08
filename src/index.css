@@ -1,0 +1,17 @@
+@import 'tailwindcss';
+
+body {
+	background: linear-gradient(135deg, #fff7ed, #ffe4e6, #fdf2f8);
+	color: #7c2d12;
+}
+
+h1,
+h2 {
+	font-family: 'Great Vibes', serif;
+}
+
+p,
+button,
+span {
+	font-family: 'Poppins', sans-serif;
+}
